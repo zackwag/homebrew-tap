@@ -1,8 +1,8 @@
 class Media2mqttCoordinator < Formula
   desc "Grouped media_player coordinator for multi-Mac media2mqtt setups"
   homepage "https://github.com/zackwag/media2mqtt"
-  url "https://github.com/zackwag/media2mqtt/archive/refs/tags/v3.3.0.tar.gz"
-  sha256 "04525f979b4afee686dc49553e77d6ebfd6322b6fb5f315bf12bc357ceaf7fd6"
+  url "https://github.com/zackwag/media2mqtt/archive/refs/tags/v3.4.0.tar.gz"
+  sha256 "89f1ca2d324e127e08bd08e36df410a20a83c54dfc8263e5e95c54cea3bb341c"
   license "MIT"
 
   depends_on "python@3.13"
