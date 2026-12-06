@@ -1,6 +1,6 @@
 cask "photosync" do
-  version "0.2.0"
-  sha256 "083e4227c41945fb11e1ae75646c92968c3cf3fe135bc1a5bc075397e1af060d"
+  version "0.2.1"
+  sha256 "01d884d0d2bc38ab437766fda6cf21a14c20922a279ee04a8267c9cb43c62711"
 
   url "https://github.com/zackwag/photosync/releases/download/v#{version}/PhotoSync.zip"
   name "PhotoSync"
@@ -29,6 +29,9 @@ cask "photosync" do
       photosync login
       photosync config
       photosync install
+
+    Syncing to a Skylight Calendar? Turn off its new-photo notifications
+    on the device, or every synced photo pops up a notification.
 
     Before uninstalling, stop the daemon with `photosync uninstall`,
     or uninstall with `brew uninstall --zap photosync`.
