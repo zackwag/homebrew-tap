@@ -1,6 +1,6 @@
 cask "photosync" do
-  version "0.2.3"
-  sha256 "c808fd1e2dc2bd84586b0eeb7c9bffbc98b6b9eebab16e456bee4fcb52569a01"
+  version "0.2.4"
+  sha256 "fa24374f48c85d1462a4c296ee7222b90c41becbf1155454d3fda1f4138b4d9a"
 
   url "https://github.com/zackwag/photosync/releases/download/v#{version}/PhotoSync.zip"
   name "PhotoSync"
