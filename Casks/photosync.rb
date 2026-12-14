@@ -1,10 +1,10 @@
 cask "photosync" do
-  version "0.2.4"
-  sha256 "fa24374f48c85d1462a4c296ee7222b90c41becbf1155454d3fda1f4138b4d9a"
+  version "0.2.5"
+  sha256 "e4acfc144ddb2c84b30f39dca9da0c29ddec849ad6e9d54b834fbf6ac41ad064"
 
   url "https://github.com/zackwag/photosync/releases/download/v#{version}/PhotoSync.zip"
   name "PhotoSync"
-  desc "Sync an iCloud Photo Album to a Skylight frame"
+  desc "Sync iCloud Photo Albums to Skylight and Aura frames"
   homepage "https://github.com/zackwag/photosync"
 
   depends_on arch: :arm64
@@ -26,12 +26,16 @@ cask "photosync" do
 
   caveats <<~EOS
     Log in, pick an album and a frame, then run the daemon in the background:
-      photosync login
+      photosync login         # Skylight
+      photosync login aura    # Aura
       photosync config
       photosync install
 
     Syncing to a Skylight Calendar? Turn off its new-photo notifications
     on the device, or every synced photo pops up a notification.
+
+    Syncing to an Aura frame? Aura may notify the frame's other members
+    about each synced photo.
 
     Before uninstalling, stop the daemon with `photosync uninstall`,
     or uninstall with `brew uninstall --zap photosync`.
