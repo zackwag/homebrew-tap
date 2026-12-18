@@ -4,10 +4,10 @@ cask "spaceshift" do
 
   url "https://github.com/zackwag/SpaceShift/releases/download/v0.1.0/SpaceShift.zip"
   name "SpaceShift"
-  desc "Menu bar app that assigns macOS apps to Spaces"
+  desc "Menu bar app that assigns apps to Spaces"
   homepage "https://github.com/zackwag/SpaceShift"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: ">= :tahoe"
 
   app "SpaceShift.app"
 
