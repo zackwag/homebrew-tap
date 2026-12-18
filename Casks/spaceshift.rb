@@ -7,7 +7,7 @@ cask "spaceshift" do
   desc "Menu bar app that assigns apps to Spaces"
   homepage "https://github.com/zackwag/SpaceShift"
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: ":tahoe"
 
   app "SpaceShift.app"
 
