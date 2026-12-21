@@ -42,15 +42,8 @@ brew install zackwag/tap/sudo-touchid
 ## Update
 
 ```bash
-brew upgrade brew-export
-brew upgrade docker-container-shim
-brew upgrade dockhide
-brew upgrade dotbuddy
-brew upgrade mac-temp
-brew upgrade media2mqtt
-brew upgrade media2mqtt-coordinator
-brew upgrade photosync
-brew upgrade remindersync
-brew upgrade spaceshift
-brew upgrade sudo-touchid
+brew update
+brew upgrade <name>
 ```
+
+For example, `brew upgrade spaceshift`.
