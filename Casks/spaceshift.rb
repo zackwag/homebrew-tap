@@ -1,13 +1,13 @@
 cask "spaceshift" do
-  version "0.1.0"
-  sha256 "ab7f62b1ed122917cb5c593caa96030425554f2c84a0e21e01cff27e2f6799ce"
+  version "0.1.2"
+  sha256 "3516d5ebf7f92f2312e10d133ec9691c8b1c6c3fc1dfc0c42915368f68d01fb7"
 
-  url "https://github.com/zackwag/SpaceShift/releases/download/v0.1.0/SpaceShift.zip"
+  url "https://github.com/zackwag/SpaceShift/releases/download/v0.1.2/SpaceShift.zip"
   name "SpaceShift"
   desc "Menu bar app that assigns apps to Spaces"
   homepage "https://github.com/zackwag/SpaceShift"
 
-  depends_on macos: ":tahoe"
+  depends_on :macos
 
   app "SpaceShift.app"
 
