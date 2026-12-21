@@ -26,6 +26,9 @@ brew install zackwag/tap/media2mqtt
 # media2mqtt-coordinator — group media2mqtt players across multiple Macs
 brew install zackwag/tap/media2mqtt-coordinator
 
+# SpaceShift — assign apps to specific macOS Spaces
+brew install zackwag/tap/spaceshift
+
 # sudo-touchid — enable Touch ID for sudo on macOS
 brew install zackwag/tap/sudo-touchid
 ```
@@ -40,5 +43,6 @@ brew upgrade dotbuddy
 brew upgrade mac-temp
 brew upgrade media2mqtt
 brew upgrade media2mqtt-coordinator
+brew upgrade spaceshift
 brew upgrade sudo-touchid
 ```
