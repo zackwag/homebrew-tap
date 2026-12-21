@@ -1,8 +1,8 @@
 cask "spaceshift" do
-  version "0.1.3"
-  sha256 "d6ba0c1855bbc432fdd7ada9ce233fd1b52d087cec658b72a9d6aee3aa4f80eb"
+  version "0.1.4"
+  sha256 "98310cf1795b434d81cbae9a514e6135045250c8bd6eb744690c9255792004ea"
 
-  url "https://github.com/zackwag/SpaceShift/releases/download/v0.1.3/SpaceShift.zip"
+  url "https://github.com/zackwag/SpaceShift/releases/download/v0.1.4/SpaceShift.zip"
   name "SpaceShift"
   desc "Menu bar app that assigns apps to Spaces"
   homepage "https://github.com/zackwag/SpaceShift"
