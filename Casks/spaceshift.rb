@@ -7,6 +7,8 @@ cask "spaceshift" do
   desc "Menu bar app that assigns apps to Spaces"
   homepage "https://github.com/zackwag/SpaceShift"
 
+  depends_on :macos
+
   app "SpaceShift.app"
 
   zap trash: "~/Library/Preferences/com.zackwag.SpaceShift.plist"
