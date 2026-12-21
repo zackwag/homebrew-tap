@@ -3,8 +3,8 @@ name: Lint
 # Runs `brew style` (Homebrew's own formula/cask linter) against every
 # Formula and Cask. This catches Homebrew-specific issues (e.g. component
 # ordering, FormulaAudit cops, cask array formatting) that generic RuboCop
-# would miss. Runs on macOS since Homebrew ships preinstalled there and
-# some formulae/casks in this tap are macOS-only.
+# would miss. Runs on Ubuntu because hosted macOS runners can queue long
+# enough to time out, and `brew style` only reads the files.
 
 on:
   pull_request:
@@ -17,10 +17,11 @@ permissions:
 jobs:
   lint:
     name: Lint
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v7
 
       - name: brew style
-        run: brew style Formula/*.rb Casks/*.rb
+        # Homebrew is preinstalled on the Ubuntu image but not on PATH.
+        run: /home/linuxbrew/.linuxbrew/bin/brew style Formula/*.rb Casks/*.rb
